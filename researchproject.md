@@ -16,8 +16,6 @@ This project also explores how unequal arts funding and policy decisions have re
 
 # Works Cited
 
-(add HTML code to do the hanging indentation, as seen below)
-
 <style>
   .works-cited {
     margin-left: 2em;
