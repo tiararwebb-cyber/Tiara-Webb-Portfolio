@@ -10,7 +10,9 @@ This interactive Tracery project explores how unequal access to arts education a
 # Abstract
 
 The disproportion and inadequate access to arts education in underserved communities is apparent, specifically among Black students and youth from low-income background. To explore these inequalities, this digital humanities project used Tracery to highlight the importance of accessible arts education in these communities. Studies demonstrate that arts education has a positive effect on academic achievement, social-emotional development, and student engagement (Bowen and Kisida; Cano). 
+
 However, limited funding and policies being put in place such as budget cuts disproportionately affect underserved communities, leaving several students without these valuable opportunities (Botero; Kornbluh). Beyond academics, arts education also empowers Black students to strengthen their cultural identity and self-expression. Studies by Bradshaw-Beaumont, Howell, and Walton demonstrate ties to cultural identity and representation have appositive correlation with personal and academic growth.
+
 This project also explores how unequal arts funding and policy decisions have restricted access to these opportunities, especially in the wake of the COVID-19 pandemic (Chen; Dik et al.). Ultimately, this research challenges the idea that arts education is optional or an extracurricular luxury rather than a fundamental tool for learning and creativity. It calls attention to how cuts to school art programs disproportionately affect Black youth and questions why access to creative opportunities depends so heavily on race and socioeconomic status. Expanding access to arts education is essential to promoting educational equity, cultural representation, and the success of underserved communities (Sidford).
  
 
