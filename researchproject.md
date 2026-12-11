@@ -4,7 +4,7 @@ title: Research Project
 ---  
 
 # My Final Research Project  
-
+[Tracery Project](https://tiararwebb-cyber.github.io/Tiara-Webb-Portfolio/tracery.html)
 This interactive Tracery project explores how unequal access to arts education affects Black youth in underserved communities. Through randomized combinations of language surrounding artistic expression, cultural identity, educational opportunities, and funding disparities, the project highlights the importance of accessible arts programs. Each generated statement demonstrates how arts education supports academic growth, cultural representation, and self-expression while exposing the inequalities that limit these opportunities for Black students.
 
 # Abstract
